@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLE - Sneaker Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER ₹3,999
+    </div>
+
+    <header class="header">
+
+        <a href="#" class="logo">SOLE<span>.</span></a>
+
+        <nav class="nav" id="nav">
+            <a href="#shop">Shop</a>
+            <a href="#featured">Featured</a>
+            <a href="#about">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn" id="searchToggle">⌕</button>
+
+            <button class="cart-btn" id="cartOpen">
+                Bag <span id="cartCount">0</span>
+            </button>
+
+            <button class="menu-btn" id="menuToggle">☰</button>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">THE NEW SEASON / 2026</p>
+
+            <h1>
+                MAKE<br>
+                YOUR <em>MOVE.</em>
+            </h1>
+
+            <p class="hero-text">
+                Fresh silhouettes. Everyday comfort.
+                Sneakers that keep up with whatever moves you.
+            </p>
+
+            <a href="#shop" class="primary-btn">
+                SHOP THE COLLECTION ↗
+            </a>
+
+            <div class="hero-note">
+                STEP INTO SOMETHING NEW
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="hero-circle"></div>
+
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=90"
+                alt="Red sneaker"
+                class="hero-shoe"
+            >
+
+            <div class="floating-label">
+                DROP<br>
+                <b>01 / 26</b>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TICKER -->
+
+    <section class="ticker">
+        FIND YOUR FREQUENCY ✳ MOVE DIFFERENT ✳
+        EVERYDAY ICONS ✳ FIND YOUR FREQUENCY ✳
+    </section>
+
+
+    <!-- SHOP SECTION -->
+
+    <section class="shop-section section" id="shop">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">CURATED FOR YOU</p>
+                <h2>THE COLLECTION<span>.</span></h2>
+            </div>
+
+            <p class="muted">Good shoes. Better days.</p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="toolbar">
+
+            <div class="filters" id="filters">
+
+                <button class="filter active" data-category="All">
+                    All Sneakers
+                </button>
+
+                <button class="filter" data-category="Running">
+                    Running
+                </button>
+
+                <button class="filter" data-category="Lifestyle">
+                    Lifestyle
+                </button>
+
+                <button class="filter" data-category="Basketball">
+                    Basketball
+                </button>
+
+            </div>
+
+
+            <div class="tools">
+
+                <label class="search-wrap">
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search sneakers..."
+                    >
+                </label>
+
+                <select id="sortSelect">
+                    <option value="featured">Sort: Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCTS -->
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <p class="empty-state" id="emptyState" hidden>
+            No sneakers found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- FEATURED SECTION -->
+
+    <section class="feature-banner" id="featured">
+
+        <div class="feature-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1200&q=85"
+                alt="White sneaker"
+            >
+
+        </div>
+
+
+        <div class="feature-copy">
+
+            <p class="eyebrow">SPOTLIGHT / 001</p>
+
+            <h2>
+                THE EVERYDAY<br>
+                <em>ESSENTIAL.</em>
+            </h2>
+
+            <p>
+                Clean lines, all-day comfort, and a look
+                that works with everything. Meet your new
+                go-to pair.
+            </p>
+
+            <a href="#shop" class="light-btn">
+                EXPLORE THE EDIT ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="values section" id="about">
+
+        <div>
+            <span class="value-icon">✳</span>
+            <h3>MADE TO MOVE</h3>
+            <p>Comfort-first picks for wherever the day takes you.</p>
+        </div>
+
+        <div>
+            <span class="value-icon">↗</span>
+            <h3>GOOD DESIGN</h3>
+            <p>Fresh shapes and timeless styles, all in one place.</p>
+        </div>
+
+        <div>
+            <span class="value-icon">♡</span>
+            <h3>LOVE YOUR PAIR</h3>
+            <p>Easy returns make finding your fit feel simple.</p>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#" class="logo">SOLE<span>.</span></a>
+
+        <p>Walk your own way. © 2026 SOLE Store.</p>
+
+        <a href="#">BACK TO TOP ↑</a>
+
+    </footer>
+
+
+    <!-- CART DRAWER -->
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="drawer-head">
+
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>YOUR BAG <span id="drawerCount">(0)</span></h2>
+            </div>
+
+            <button class="close-btn" id="cartClose">×</button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems"></div>
+
+
+        <div class="cart-footer">
+
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <strong id="subtotal">₹0</strong>
+            </div>
+
+            <p class="shipping-note">
+                Shipping and taxes calculated at checkout.
+            </p>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                CONTINUE TO CHECKOUT ↗
+            </button>
+
+            <p class="demo-note">
+                Demo store — checkout is a preview only.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
